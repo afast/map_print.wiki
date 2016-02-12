@@ -1,4 +1,6 @@
-# PDF Options, passed directly on to Prawn generator. For more info see [here](http://prawnpdf.org/api-docs/2.0/Prawn/Document.html#initialize-instance_method).
+# PDF Options, passed directly on to Prawn generator.
+
+For more info see [here](http://prawnpdf.org/api-docs/2.0/Prawn/Document.html#initialize-instance_method).
 * `:page_size` –
   One of the `PDF::Core::PageGeometry` sizes, e.g. LETTER, A4, LEGAL, etc. Defaults to LETTER
 * `:page_layout` –
