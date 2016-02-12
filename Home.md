@@ -16,29 +16,30 @@ This hash consists of some high level entries:
     Specify either `png` or `pdf`.
 * [[PDF Options|pdf-options]]
     PDF Options are directly passed on to Prawn to generate the pdf document. See [here](http://prawnpdf.org/api-docs/2.0/Prawn/Document.html#initialize-instance_method) for more info. As of today these options include:
-    * :page_size
-      One of the PDF::Core::PageGeometry sizes, e.g. LETTER, A4, LEGAL, etc. Defaults to LETTER
-    * :page_layout
-      Either :portrait or :landscape. Defaults to :portrait
-    * :margin
+
+    * `:page_size` –
+      One of the `PDF::Core::PageGeometry` sizes, e.g. LETTER, A4, LEGAL, etc. Defaults to LETTER
+    * `:page_layout` –
+      Either `:portrait` or `:landscape`. Defaults to `:portrait`
+    * `:margin` –
       Sets the margin on all sides in points [0.5 inch]
-      * :left_margin
+      * `:left_margin` –
         Sets the left margin in points [0.5 inch]
-      * :right_margin
+      * `:right_margin` –
         Sets the right margin in points [0.5 inch]
-      * :top_margin
+      * `:top_margin` –
         Sets the top margin in points [0.5 inch]
-      * :bottom_margin
+      * `:bottom_margin` –
         Sets the bottom margin in points [0.5 inch]
-    * :skip_page_creation
+    * `:skip_page_creation` –
       Creates a document without starting the first page [false]
-    * :compress
+    * `:compress` –
       Compresses content streams before rendering them [false]
-    * :background
+    * `:background` –
       An image path to be used as background on all pages [nil]
-    * :background_scale
+    * `:background_scale` –
       Backgound image scale [1] [nil]
-    * :info
+    * `:info` –
       Generic hash allowing for custom metadata properties [nil]
 * [[PNG Options|png-options]]
 * [[Map|map]]
