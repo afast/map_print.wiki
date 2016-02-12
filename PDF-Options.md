@@ -29,7 +29,7 @@ For more info see [here](http://prawnpdf.org/api-docs/2.0/Prawn/Document.html#in
 # Example
 ```ruby
 pdf_options: {
-  page_size: 'A4', # A0-10, B0-10, C0-10
-  page_layout: :portrait # :portrait, :landscape
+  page_size: 'A4', 
+  page_layout: :portrait
 }
 ```
