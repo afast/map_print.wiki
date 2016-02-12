@@ -1,4 +1,7 @@
 # Available PNG Options
-* `:width` – The full image's width.
-* `:height` – The full image's height.
-* `:background_color` – The image's background color. Can be name or hex code (#ffffff). Default is transparent.
+### `:width`
+The full image's width.
+### `:height`
+The full image's height.
+### `:background_color`
+The image's background color. Can be name or hex code (#ffffff). Default is transparent.
