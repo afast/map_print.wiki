@@ -12,4 +12,5 @@ png_options: {
   width: 500,
   height: 800,
   background_color: 'white'
-}```
+}
+```
