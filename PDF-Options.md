@@ -25,3 +25,11 @@ For more info see [here](http://prawnpdf.org/api-docs/2.0/Prawn/Document.html#in
   Backgound image scale [1] [nil]
 * `:info` –
   Generic hash allowing for custom metadata properties [nil]
+
+# Example
+```ruby
+pdf_options: {
+  page_size: 'A4', # A0-10, B0-10, C0-10
+  page_layout: :portrait # :portrait, :landscape
+}
+```
