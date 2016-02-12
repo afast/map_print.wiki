@@ -7,14 +7,14 @@ For more info see [here](http://prawnpdf.org/api-docs/2.0/Prawn/Document.html#in
   Either `:portrait` or `:landscape`. Defaults to `:portrait`
 * `:margin` –
   Sets the margin on all sides in points [0.5 inch]
-* `:left_margin` –
-  Sets the left margin in points [0.5 inch]
-* `:right_margin` –
-  Sets the right margin in points [0.5 inch]
-* `:top_margin` –
-  Sets the top margin in points [0.5 inch]
-* `:bottom_margin` –
-  Sets the bottom margin in points [0.5 inch]
+  * `:left_margin` –
+    Sets the left margin in points [0.5 inch]
+  * `:right_margin` –
+    Sets the right margin in points [0.5 inch]
+  * `:top_margin` –
+    Sets the top margin in points [0.5 inch]
+  * `:bottom_margin` –
+    Sets the bottom margin in points [0.5 inch]
 * `:skip_page_creation` –
   Creates a document without starting the first page [false]
 * `:compress` –
