@@ -1,10 +1,10 @@
 # Available PNG Options
 ### `:width`
-The full image's width.
+Integer. The full image's width in pixels.
 ### `:height`
-The full image's height.
+Integer. The full image's height in pixels.
 ### `:background_color`
-The image's background color. Can be name or hex code (#ffffff). Default is transparent.
+String. The image's background color. Can be name or hex code (#ffffff). Default is transparent.
 
 # Example
 ```ruby
