@@ -13,12 +13,16 @@ The usage is mainly to create a huge hash which contains all the information for
 This hash consists of some high level entries:
 
 * [[Format|format]]
+
     Specify either `png` or `pdf`.
 * [[PDF Options|pdf-options]]
-    PDF Options are directly passed on to Prawn to generate the pdf document. See [here](http://prawnpdf.org/api-docs/2.0/Prawn/Document.html#initialize-instance_method) for more info.
+
+    PDF Options are directly passed on to Prawn to generate the pdf document. See [here](http://prawnpdf.org/api-docs/2.0/Prawn/Document.html#initialize-instance_method) for more info. Will be ignored if format is `png`.
 * [[PNG Options|png-options]]
-  Includes dimensions and background color.
+
+  Includes dimensions and background color. Will be ignored if format is `pdf`.
 * [[Map|map]]
+
   Contains bounding latitudes and longitudes, as well as zoom, position and printed final size. It also contains the layers and GeoJSON.
   * [[Layers|layers]] Indicate what layers to print on the map, it's possible to combine many
   * [[GeoJSON|geojson]] Indicate a GeoJSON with elements to be drawn on the map.
