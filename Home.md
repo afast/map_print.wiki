@@ -28,13 +28,13 @@ This hash consists of some high level entries:
   * [[GeoJSON|geojson]] Indicate a GeoJSON with elements to be drawn on the map.
 * [[Scalebar|scalebar]]
 
-Place a scalebar anywhere on the image or pdf. Over the map or elsewhere!
+  Place a scalebar anywhere on the image or pdf. Over the map or elsewhere!
 * [[Legend|legend]]
 
-Use for reference of objects printed on top of the map 
+  Use for reference of objects printed on top of the map 
 * [[Images|images]]
 
-Place images anywhere on the png or pdf. Allowing you to place logos and other references.
+  Place images anywhere on the png or pdf. Allowing you to place logos and other references.
 * [[Texts|texts]]
 
-You can place descriptions of your map around it.
+  You can place descriptions of your map around it.
