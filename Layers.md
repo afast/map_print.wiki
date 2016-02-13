@@ -12,7 +12,7 @@ Layers is an array of
 map: {
   layers: [{ # Whatever layers you want to include. Currently only OSM and Bing are supported
     type: 'osm', # (osm, bing) to understand variable substitution and stitching toghether the final image
-    urls: ['http://a.tile.thunderforest.com/transport/${z}/${x}/${y}.png'], # currently only one is being used, in the future it will load balance
+    urls: ['http://a.tile.thunderforest.com/transport/${z}/${x}/${y}.png'],in the future it will load balance
     level: 1, # used to order the layer appearance
     opacity: 1.0 # in case you want the layer to have some transparency
   }]
