@@ -19,8 +19,9 @@ This hash consists of some high level entries:
 * [[PNG Options|png-options]]
   Includes dimensions and background color.
 * [[Map|map]]
-  * [[Layers|layers]]
-  * [[GeoJSON|geojson]]
+  Contains bounding latitudes and longitudes, as well as zoom, position and printed final size. It also contains the layers and GeoJSON.
+  * [[Layers|layers]] Indicate what layers to print on the map, it's possible to combine many
+  * [[GeoJSON|geojson]] Indicate a GeoJSON with elements to be drawn on the map.
 * [[Scalebar|scalebar]]
 * [[Legend|legend]]
 * [[Images|images]]
