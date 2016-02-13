@@ -26,7 +26,7 @@ This hash consists of some high level entries:
   Contains bounding latitudes and longitudes, as well as zoom, position and printed final size. It also contains the layers and GeoJSON.
   * [[Layers|layers]] Indicate what layers to print on the map, it's possible to combine many
   * [[GeoJSON|geojson]] Indicate a GeoJSON with elements to be drawn on the map.
-* [[Scalebar|scalebar]]
-* [[Legend|legend]]
-* [[Images|images]]
-* [[Texts|texts]]
+* [[Scalebar|scalebar]] Place a scalebar anywhere on the image or pdf. Over the map or elsewhere!
+* [[Legend|legend]] Use for reference of objects printed on top of the map 
+* [[Images|images]] Place images anywhere on the png or pdf. Allowing you to place logos and other references.
+* [[Texts|texts]] You can place descriptions of your map around it.
