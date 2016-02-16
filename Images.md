@@ -8,7 +8,7 @@ The `images` property should be an array of the following items:
 
 ## Example
 ```ruby
-{
+images: [{
   path: './file.png', # can be a url
   position: {x: 50, y: 50 },
   options: {
@@ -17,5 +17,5 @@ The `images` property should be an array of the following items:
       height: 25
     }
   }
-}
+}]
 ```
