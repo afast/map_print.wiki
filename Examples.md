@@ -53,7 +53,7 @@
     },
     {
       "type": "Feature",
-      "properties": { "image": "examples/marker.png" },
+      "properties": { "image": "https://www.iconfinder.com/icons/743821/download/png/128" },
       "geometry": {
         "type": "Point",
         "coordinates": [ -56.255128383636475, -33.92120363341416 ]
@@ -61,7 +61,7 @@
     },
     {
       "type": "Feature",
-      "properties": {"image": "examples/marker.png"},
+      "properties": {"image": "https://www.iconfinder.com/icons/743821/download/png/128"},
       "geometry": {
         "type": "Point",
         "coordinates": [ -56.25525712966919, -33.92058043159128 ]
@@ -69,7 +69,7 @@
     },
     {
       "type": "Feature",
-      "properties": {"image": "examples/marker.png"},
+      "properties": {"image": "https://www.iconfinder.com/icons/743821/download/png/128"},
       "geometry": {
         "type": "Point",
         "coordinates": [ -56.25671625137329, -33.92085642153236 ]
@@ -206,7 +206,7 @@
     },
     {
       "type": "Feature",
-      "properties": { "image": "examples/marker.png" },
+      "properties": { "image": "https://www.iconfinder.com/icons/743821/download/png/128" },
       "geometry": {
         "type": "Point",
         "coordinates": [9.263405799865723, 51.05882189478636]
@@ -214,7 +214,7 @@
     },
     {
       "type": "Feature",
-      "properties": { "image": "examples/marker.png" },
+      "properties": { "image": "https://www.iconfinder.com/icons/743821/download/png/128" },
       "geometry": {
         "type": "Point",
         "coordinates": [9.28919792175293, 51.04123199744911]
@@ -281,7 +281,7 @@
     columns: 1,
     rows: 1,
     elements: [{
-      image: 'examples/marker.png',
+      image: 'https://www.iconfinder.com/icons/743821/download/png/128',
       text: 'City'
     }]
   }
