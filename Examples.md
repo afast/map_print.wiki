@@ -1,3 +1,7 @@
+Use these hashes to initialize core and output to a file like this:
+
+`MapPrint::Core.new(hash).print(file_path)`
+
 # Farm
 
 ```ruby
