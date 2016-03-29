@@ -9,6 +9,12 @@ Currently we only support a "bar" scale bar with the following options:
 * `bar_height` how tall to draw the bar
 * `background_color` Color to use for the scale bar background, ImageMagick is used to anything it accepts including 'transparent', <color name> or hex.
 * `background_opacity` if you want the background color to include some transparency.
+* `text_style` styling options:
+  * `fill_color` background color
+  * `color` the text color.
+  * `font` the font to use, make sure it is installed on your system.
+  * `pointsize` the size of the text.
+  * `gravity` Where on the box to align the text.
 
 ## Example
 ```ruby
