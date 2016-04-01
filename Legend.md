@@ -7,7 +7,10 @@ The main goal is for the legend to be as predictable as possible. For this reaso
 * `textbox_size: {width: 40, height: 16}` The box size for the text.
 * `textbox_style` Contains a number of stiles for the textbox: `fill_color`, `color`, `font`, `pointsize`, `gravity` as defined by ImageMagick.
 * `orientation` either horizontal or vertical. The direction in which elements will be placed.
-* `overflow` What to do if the amount of elements is greater than `columns * rows`. Currently only `hidden` is supported. But `compact` and `expand` are planned for future versions.
+* `overflow` What to do if the amount of elements is greater than `columns * rows`.
+  * `hidden`  Don't show extra elements
+  * `compact` Make columns/rows small depending on orientation to fit elements in available space
+  * `expand`  Increase size of the legend element. It will grow depending on the orientation if more elements are available
 * `columns` The number of columns present on the legend
 * `rows` The number of rows present on the legend
 * `elements` Array of `{image: './file.png', text: 'text'}` indicating image path (file or url) and text to show.
